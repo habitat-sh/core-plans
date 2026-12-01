@@ -1,7 +1,7 @@
 # shellcheck disable=SC2034
 pkg_name=go27
 pkg_origin=core
-pkg_version="1.27.3"
+pkg_version="1.27.4"
 pkg_bootstrap_pkg="core/go26"
 pkg_description="Go is an open source programming language that makes it easy to
   build simple, reliable, and efficient software."
@@ -9,7 +9,7 @@ pkg_upstream_url=https://golang.org/
 pkg_license=("BSD-3-Clause")
 pkg_maintainer="The Habitat Maintainers <humans@habitat.sh>"
 pkg_source="https://dl.google.com/go/go${pkg_version}.src.tar.gz"
-pkg_shasum="6e7749035cf360f06b2575d162ea79df9fda8ef671889e5c375f8e50777f26bb"
+pkg_shasum="73cfb8571aec0c01177687db87163d46aa20e9779672772891aa17654d9a6099"
 pkg_dirname=go
 pkg_deps=(
   core/glibc
