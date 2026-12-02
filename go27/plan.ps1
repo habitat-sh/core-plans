@@ -1,12 +1,12 @@
 $pkg_name="go27"
 $pkg_origin="core"
-$pkg_version="1.27.3"
+$pkg_version="1.27.4"
 $pkg_description="Go is an open source programming language that makes it easy to build simple, reliable, and efficient software."
 $pkg_upstream_url="https://golang.org/"
 $pkg_license=@("BSD-3-Clause")
 $pkg_maintainer="The Habitat Maintainers <humans@habitat.sh>"
 $pkg_source="https://dl.google.com/go/go$pkg_version.windows-amd64.msi"
-$pkg_shasum="89ec8325f667c674fe1b94a5a88e26932aa12323589881927ff54da99d4b7faa"
+$pkg_shasum="ae9e383a027ac83c227efd0be3173bf98bccfa5d966a206dff7998f4a3d8449c"
 $pkg_build_deps=@("core/lessmsi")
 $pkg_dirname="go27"
 $pkg_bin_dirs=@("bin")
