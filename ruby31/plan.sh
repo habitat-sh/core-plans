@@ -1,3 +1,4 @@
+# This plan has migrated to core-packages-internal and will not be maintained here.
 pkg_name=ruby31
 pkg_origin=core
 pkg_major=3.1
