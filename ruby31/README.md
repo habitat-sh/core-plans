@@ -1,5 +1,7 @@
 # ruby31
 
+> This plan has moved to the [core-packages-internal repository](https://github.com/habitat-sh/core-packages-internal).
+
 This is a fork from the habitat team.
 
 A dynamic, open source programming language with a focus on simplicity and productivity. It has an elegant syntax that is natural to read and easy to write.
